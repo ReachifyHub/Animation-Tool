@@ -1,0 +1,6 @@
+{
+  "name": "AI 3D Animation Studio",
+  "description": "Reusable AI-directed 3D animation production studio powered by Three.js, React Three Fiber, and Remotion with voiceover-first beat timing, procedural 3D/2D asset library, and visual QA.",
+  "requestFramePermissions": [],
+  "capabilities": []
+}
